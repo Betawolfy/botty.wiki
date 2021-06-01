@@ -1,0 +1,1 @@
+Botty anti hack est un bot de support, de sécurité et de fun. Il propose également un système d'économie intégré pour permettre aux propriétaires de serveurs de créer leurs propres commandes par exemple. Botty possède aussi un système de ticket permettant de choisir quelle type de support le membre demande au staff. 
